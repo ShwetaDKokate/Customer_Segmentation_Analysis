@@ -3,7 +3,7 @@
 \<p align="center">   \<strong>Transforming Customer Data into Meaningful Business Insights using Machine Learning\</strong> \</p>
 
 \<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10+-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-K--Means-orange](https://img.shields.io/badge/Machine%20Learning-K--Means-orange)" />   \<img src="[https://img.shields.io/badge/Scikit--Learn-ML-blue?logo=scikitlearn](https://img.shields.io/badge/Scikit--Learn-ML-blue?logo=scikitlearn)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)" />   \<img src="[https://img.shields.io/badge/Project-Completed-success](https://img.shields.io/badge/Project-Completed-success)" /> \</p>
-
+![Age Boxplot](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/age_boxplot.png)
 ---
 
 ## 📌 Project Overview
