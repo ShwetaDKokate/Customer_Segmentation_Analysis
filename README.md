@@ -1,9 +1,17 @@
 # 🛍️ Customer Segmentation Analysis using K-Means Clustering
 
-\<p align="center">   \<strong>Transforming Customer Data into Meaningful Business Insights using Machine Learning\</strong> \</p>
+<p align="center">
+  <strong>Transforming Customer Data into Meaningful Business Insights using Machine Learning</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10+-blue?logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-K--Means-orange](https://img.shields.io/badge/Machine%20Learning-K--Means-orange)" />   \<img src="[https://img.shields.io/badge/Scikit--Learn-ML-blue?logo=scikitlearn](https://img.shields.io/badge/Scikit--Learn-ML-blue?logo=scikitlearn)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)" />   \<img src="[https://img.shields.io/badge/Project-Completed-success](https://img.shields.io/badge/Project-Completed-success)" /> \</p>
-![Age Boxplot](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/age_boxplot.png)
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-K--Means-orange" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-ML-blue?logo=scikitlearn" />
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas" />
+  <img src="https://img.shields.io/badge/Project-Completed-success" />
+</p>
+
 ---
 
 ## 📌 Project Overview
@@ -36,44 +44,38 @@ By grouping customers into meaningful segments, businesses can develop personali
 
 **Total Records:** 200 Customers
 
-| Feature                | Description                                        |
-| ---------------------- | -------------------------------------------------- |
-| CustomerID             | Unique customer identification number              |
-| Gender                 | Male/Female                                        |
-| Age                    | Customer age                                       |
-| Annual Income (k$)     | Annual income in thousand dollars                  |
+| Feature | Description |
+|---|---|
+| CustomerID | Unique customer identification number |
+| Gender | Male/Female |
+| Age | Customer age |
+| Annual Income (k$) | Annual income in thousand dollars |
 | Spending Score (1–100) | Score assigned based on customer spending behavior |
 
 ### Features Selected for Clustering
-
-The following features were selected:
 
 - Age
 - Annual Income (k$)
 - Spending Score (1–100)
 
-These attributes help identify different customer characteristics and spending patterns.
-
 ---
 
 ## 🛠️ Technologies & Tools Used
 
-| Technology       | Purpose                        |
-| ---------------- | ------------------------------ |
-| Python           | Core Programming Language      |
-| Pandas           | Data Manipulation and Analysis |
-| NumPy            | Numerical Computation          |
-| Matplotlib       | Data Visualization             |
-| Seaborn          | Statistical Visualization      |
-| Scikit-learn     | Machine Learning               |
-| StandardScaler   | Feature Scaling                |
-| Jupyter Notebook | Development Environment        |
+| Technology | Purpose |
+|---|---|
+| Python | Core Programming Language |
+| Pandas | Data Manipulation and Analysis |
+| NumPy | Numerical Computation |
+| Matplotlib | Data Visualization |
+| Seaborn | Statistical Visualization |
+| Scikit-learn | Machine Learning |
+| StandardScaler | Feature Scaling |
+| Jupyter Notebook | Development Environment |
 
 ---
 
 ## ⚙️ Project Workflow
-
-The project follows a complete Data Science workflow:
 
 1. **Data Loading:** Imported the dataset using Pandas.
 2. **Data Inspection:** Examined dataset structure, columns, and data types.
@@ -99,19 +101,19 @@ Exploratory Data Analysis was performed to understand customer characteristics, 
 
 ### Gender Distribution
 
-
+![Gender Distribution](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/gender_distribution.png)
 
 ### Customer Age Distribution
 
-
+![Age Distribution](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/age_distribution.png)
 
 ### Annual Income Distribution
 
-
+![Income Distribution](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/income_distribution.png)
 
 ### Spending Score Distribution
 
-
+![Spending Score Distribution](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/spending_score_distribution.png)
 
 ## 2. Outlier Detection
 
@@ -119,21 +121,21 @@ Boxplots were used to examine the distribution of numerical features and identif
 
 ### Age Boxplot
 
-
+![Age Boxplot](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/age_boxplot.png)
 
 ### Annual Income Boxplot
 
-
+![Income Boxplot](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/income_boxplot.png)
 
 ### Spending Score Boxplot
 
-
+![Spending Boxplot](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/spending_boxplot.png)
 
 ## 3. Correlation Analysis
 
 The correlation heatmap helps understand relationships between numerical features.
 
-
+![Correlation Heatmap](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/correlation_heatmap.png)
 
 *Note: CustomerID is an identifier and does not represent a meaningful customer behavior feature.*
 
@@ -141,11 +143,11 @@ The correlation heatmap helps understand relationships between numerical feature
 
 ### Annual Income vs Spending Score
 
-
+![Income vs Spending](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/income_vs_spending.png)
 
 ### Annual Income vs Spending Score by Gender
 
-
+![Income vs Spending by Gender](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/income_vs_spending_gender.png)
 
 ---
 
@@ -177,7 +179,7 @@ The Elbow Method was used to determine the optimal number of clusters.
 
 It calculates the Within-Cluster Sum of Squares (WCSS) for different values of K.
 
-
+![Elbow Method](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/elbow_method.png)
 
 **Observation:** The Elbow Method indicates that K = 5 is a reasonable choice for this customer segmentation analysis.
 
@@ -185,7 +187,7 @@ It calculates the Within-Cluster Sum of Squares (WCSS) for different values of K
 
 The K-Means model was implemented to group customers into five different clusters based on their characteristics.
 
-
+![Customer Segments](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/customer_segments.png)
 
 The visualization displays different customer groups using color-coded clusters and their centroids.
 
@@ -193,28 +195,26 @@ The visualization displays different customer groups using color-coded clusters 
 
 The following visualization represents the distribution of customers across the identified clusters.
 
-
+![Cluster Distribution](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/cluster_distribution.png)
 
 ## 5. Customer Segment Distribution
 
-
+![Customer Segment Distribution](https://raw.githubusercontent.com/ShwetaDKokate/Customer_Segmentation_Analysis/main/images/customer_segment_distribution.png)
 
 ---
 
 # 💼 Business Insights & Customer Segmentation
 
-The clustering analysis identified five distinct customer segments based on income and spending behavior.
+The clustering analysis identifies five customer segments based on income and spending behavior.
 
 ### 1. High Income – High Spending Customers
 
 **Characteristics:**
-
 - Higher annual income.
 - Higher spending score.
 - Strong purchasing potential.
 
 **Business Strategy:**
-
 - Premium membership programs.
 - Exclusive offers.
 - Personalized shopping experiences.
@@ -223,13 +223,11 @@ The clustering analysis identified five distinct customer segments based on inco
 ### 2. High Income – Low Spending Customers
 
 **Characteristics:**
-
 - Higher annual income.
 - Lower spending score.
 - Potential for increased customer engagement.
 
 **Business Strategy:**
-
 - Personalized product recommendations.
 - Special promotional offers.
 - Targeted marketing campaigns.
@@ -237,13 +235,11 @@ The clustering analysis identified five distinct customer segments based on inco
 ### 3. Average Income – Average Spending Customers
 
 **Characteristics:**
-
 - Moderate annual income.
 - Moderate spending behavior.
 - Regular purchasing patterns.
 
 **Business Strategy:**
-
 - Seasonal discounts.
 - Loyalty programs.
 - Product recommendations.
@@ -251,13 +247,11 @@ The clustering analysis identified five distinct customer segments based on inco
 ### 4. Low Income – High Spending Customers
 
 **Characteristics:**
-
 - Lower annual income.
 - Higher spending score.
 - Active purchasing behavior.
 
 **Business Strategy:**
-
 - Value-based promotions.
 - Special shopping deals.
 - Customer engagement campaigns.
@@ -265,13 +259,11 @@ The clustering analysis identified five distinct customer segments based on inco
 ### 5. Low Income – Low Spending Customers
 
 **Characteristics:**
-
 - Lower annual income.
 - Lower spending score.
 - Relatively lower purchasing engagement.
 
 **Business Strategy:**
-
 - Budget-friendly products.
 - Affordable product bundles.
 - Discount campaigns.
@@ -287,7 +279,7 @@ Customer segmentation helps businesses:
 - Optimize promotional strategies.
 - Make better business decisions.
 
-*Note: The segment descriptions are business interpretations. Actual cluster IDs should be mapped to their respective centroids before assigning individual segment names.*
+*Note: These are general business interpretations. Actual cluster IDs should be mapped to their respective centroids before assigning individual segment names.*
 
 ---
 
@@ -406,7 +398,6 @@ Run the notebook cells sequentially to explore the complete analysis and machine
 Artificial Intelligence & Data Science Engineering Student
 
 **Technical Interests:**
-
 - Data Science
 - Machine Learning
 - Artificial Intelligence
@@ -417,10 +408,10 @@ Artificial Intelligence & Data Science Engineering Student
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you found this project interesting, consider giving this repository a star!
-\</p>
+<p align="center">
+  ⭐ If you found this project interesting, consider giving this repository a star!
+</p>
 
-\<p align="center">
-&#x20; \<strong>Turning Data into Insights. Turning Insights into Decisions.\</strong>
-\</p>
+<p align="center">
+  <strong>Turning Data into Insights. Turning Insights into Decisions.</strong>
+</p>
