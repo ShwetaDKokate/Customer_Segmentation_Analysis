@@ -92,61 +92,51 @@ The analysis includes:
 
 The following visualizations provide a better understanding of customer demographics, income patterns, spending behavior, and clustering results.
 
-### 1. Gender Distribution
 
+## 📊 Data Visualizations
+
+### 1. Gender Distribution
 ![Gender Distribution](images/gender_distribution.webp)
 
 ### 2. Customer Age Distribution
-
 ![Age Distribution](images/age_distribution.webp)
 
 ### 3. Annual Income Distribution
-
 ![Income Distribution](images/income_distribution.webp)
 
 ### 4. Spending Score Distribution
-
-![Spending Score Distribution](images/spending_score_distribution.webp)
+![Spending Score](images/spending_score_distribution.webp)
 
 ### 5. Age Boxplot
-
 ![Age Boxplot](images/age_boxplot.webp)
 
 ### 6. Annual Income Boxplot
-
 ![Income Boxplot](images/income_boxplot.webp)
 
 ### 7. Spending Score Boxplot
-
 ![Spending Boxplot](images/spending_boxplot.webp)
 
 ### 8. Correlation Heatmap
-
 ![Correlation Heatmap](images/correlation_heatmap.webp)
 
 ### 9. Income vs Spending Score
-
 ![Income vs Spending](images/income_vs_spending.webp)
 
 ### 10. Income vs Spending by Gender
-
-![Income vs Spending Gender](images/income_vs_spending_gender.webp)
+![Income vs Spending by Gender](images/income_vs_spending_gender.webp)
 
 ### 11. Elbow Method
-
 ![Elbow Method](images/elbow_method.webp)
 
 ### 12. Customer Segments
-
 ![Customer Segments](images/customer_segments.webp)
 
 ### 13. Cluster Distribution
-
 ![Cluster Distribution](images/cluster_distribution.webp)
 
 ### 14. Customer Segment Distribution
-
 ![Customer Segment Distribution](images/customer_segment_distribution.webp)
+
 
 ## 🤖 Machine Learning Model
 
